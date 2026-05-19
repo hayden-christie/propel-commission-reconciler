@@ -1,0 +1,11 @@
+carrier,statement_date,payment_period,agent_npn,agent_name,member_id,member_name,plan_name,plan_type,effective_date,commission_type,commission_amount,status
+Humana,2024-02-15,January 2024,1234567,Sarah Mitchell,H0001-001,James Thornton,Humana Gold Plus H0001,HMO,2024-01-01,New Enrollment,450.00,Paid
+Humana,2024-02-15,January 2024,1234567,Sarah Mitchell,H0001-002,Linda Kowalski,Humana Gold Plus H0001,HMO,2023-06-01,Renewal,25.00,Paid
+Humana,2024-02-15,January 2024,1234567,Sarah Mitchell,H0001-003,Robert Nguyen,Humana Choice PPO H5216,PPO,2024-01-01,New Enrollment,500.00,Paid
+Humana,2024-02-15,January 2024,1234567,Sarah Mitchell,H0001-004,Patricia Okafor,Humana Gold Plus H0001,HMO,2023-03-15,Renewal,25.00,Paid
+Humana,2024-02-15,January 2024,1234567,Sarah Mitchell,H0001-005,Michael Torres,Humana Choice PPO H5216,PPO,2023-11-01,Renewal,28.00,Paid
+Humana,2024-02-15,January 2024,1234567,Sarah Mitchell,H0001-006,Dorothy Pham,Humana Gold Plus H0001,HMO,2024-01-01,New Enrollment,450.00,Paid
+Humana,2024-02-15,January 2024,1234567,Sarah Mitchell,H0001-007,Eugene Blackwell,Humana Value H6622,PFFS,2023-09-01,Renewal,22.00,Paid
+Humana,2024-02-15,January 2024,1234567,Sarah Mitchell,H0001-008,Carol Jensen,Humana Choice PPO H5216,PPO,2024-01-01,New Enrollment,500.00,Paid
+Humana,2024-02-15,January 2024,1234567,Sarah Mitchell,H0001-009,Frank Delgado,Humana Gold Plus H0001,HMO,2022-01-01,Renewal,25.00,Paid
+Humana,2024-02-15,January 2024,1234567,Sarah Mitchell,H0001-010,Helen Markov,Humana Value H6622,PFFS,2024-01-01,New Enrollment,380.00,Paid
